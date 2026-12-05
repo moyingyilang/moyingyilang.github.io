@@ -1,6 +1,6 @@
 {
 	"user": "moyingyilang",
-	"generatedAt": "2026-12-05T02:52:39.246Z",
+	"generatedAt": "2026-12-05T11:48:05.871Z",
 	"weeks": [
 		"2025-12-07",
 		"2025-12-14",
@@ -55,7 +55,7 @@
 		"2026-11-22",
 		"2026-11-29"
 	],
-	"recentSince": "2026-11-21T02:52:33.044Z",
+	"recentSince": "2026-11-21T11:47:58.704Z",
 	"repos": [
 		{
 			"name": "moyingyilang.github.io",
@@ -69,7 +69,7 @@
 			"fork": false,
 			"archived": false,
 			"createdAt": "2025-06-14T18:09:44Z",
-			"pushedAt": "2026-12-04T20:43:31Z",
+			"pushedAt": "2026-12-05T02:52:40Z",
 			"noStats": false,
 			"noRecent": false,
 			"weekly": [
