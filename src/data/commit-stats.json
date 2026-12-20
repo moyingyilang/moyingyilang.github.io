@@ -1,6 +1,6 @@
 {
 	"user": "moyingyilang",
-	"generatedAt": "2026-12-20T12:01:29.093Z",
+	"generatedAt": "2026-12-20T17:15:00.518Z",
 	"weeks": [
 		"2025-12-28",
 		"2026-01-04",
@@ -55,7 +55,7 @@
 		"2026-12-13",
 		"2026-12-20"
 	],
-	"recentSince": "2026-12-06T12:01:22.926Z",
+	"recentSince": "2026-12-06T17:14:54.737Z",
 	"repos": [
 		{
 			"name": "moyingyilang.github.io",
@@ -69,7 +69,7 @@
 			"fork": false,
 			"archived": false,
 			"createdAt": "2025-06-14T18:09:44Z",
-			"pushedAt": "2026-12-20T04:51:18Z",
+			"pushedAt": "2026-12-20T12:01:29Z",
 			"noStats": false,
 			"noRecent": false,
 			"weekly": [
@@ -135,7 +135,7 @@
 			"homepage": "https://moyingyilang.github.io/",
 			"description": "JMComic rewritten with kotlin,Stability and simplicity are paramount.",
 			"language": "Kotlin",
-			"stars": 6,
+			"stars": 7,
 			"forks": 1,
 			"fork": false,
 			"archived": false,
